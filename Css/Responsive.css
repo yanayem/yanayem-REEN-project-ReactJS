@@ -1,0 +1,64 @@
+/*==========================
+Tablet
+============================*/
+@media only screen and (min-width:200px) and (max-width:910px){
+  .dropdown_area ul li {
+    padding-right: 5px;
+    font-size: 12px;
+}  
+.dropdown_area ul li:last-child {
+  padding-left: 16px;
+}
+.forimg {
+  padding: 90px 45px; 
+}
+.head-text {
+  padding: 5px 0 10px 0;
+}
+.child-text h5 {
+ font-size: 15px;
+} 
+.child-text p {
+  font-size: 12px;
+}
+.slide-child {
+  padding: 35px 0;
+}
+.owl-dots {
+  margin-top: 30px;
+}
+.footer_child{
+  padding-top: 25px;
+}
+.footer-area_search from{
+  width: 100%;
+  padding: 0px;
+
+}
+.footer-area_search input{
+  float: left;
+  width: 70%;
+  padding: 0px 0 0 8px;
+  margin-top: 3px;
+}
+.footer-area_search input::placeholder {
+  font-size: 7px;
+}
+.footer-area_search button{
+  width: 30%;
+  margin-right: 0px;
+  font-size: 7px;
+  margin-top: 5px;
+  margin-right: px;
+}
+.footer-area_search button:hover{
+  border: 0px solid;
+}
+
+}
+
+@media only screen and (min-width:200px) and (max-width:480px){
+  
+ 
+
+}

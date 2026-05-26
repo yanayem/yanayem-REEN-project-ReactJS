@@ -1,0 +1,269 @@
+/*==========================
+common css
+============================*/
+body{
+  background-color:#ffffff
+  color: rgb(0, 0, 0);
+  font-family::Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  line-height: 1.5em;
+  margin: 0px;
+}
+.container{
+ 
+}
+/*==========================
+top header
+============================*/
+.main_header{
+ max-width: 100%;
+ background: #f5f7fa;
+}
+.mini_header{
+  height: 40px;
+ color: #506a85;
+
+}
+.mini_header_contract_area{
+  padding-top: 10px;
+  float: left;
+}
+.mini_header_contract_area ul{
+  padding-left: opx;
+  
+}
+.mini_header_contract_area ul li{
+  display: inline-block;
+  padding-right: 20px;
+  
+}
+.mini_header_contract_area ul li i{
+  padding-right: 3px;
+  
+}
+.mini_header_social_area{
+  text-align: right;
+  padding-top: 5px;
+}
+.mini_header_social_area ul{
+ 
+
+}
+.mini_header_social_area ul li{
+  display: inline-block;
+  padding: 5px;
+  
+}
+.mini_header_social_area ul li a{
+  text-decoration: none;
+  color: #506a85;
+}
+
+.menu_area{
+  padding: 15px 0;
+  padding-left: 20px;
+}
+.dropdown_area{
+  padding-top:12px ;
+  text-align: right;
+  font-size: 15px;
+}
+
+.dropdown_area ul{
+
+}
+.dropdown_area ul li{
+ display: inline-block;
+ padding-right: 35px;
+}
+.dropdown_area ul li:last-child{
+  text-align: right;
+  padding-left: 140px;
+ }
+.dropdown_area ul li a{
+  text-decoration: none;
+  color: #506a85;
+  font-weight: bold;
+}
+
+.first_section{
+  background: url(/Code_2/img/background1.png);
+  height: 1000px;
+}
+
+.forimg{
+  padding: 200px 100px;
+  text-align: center;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+
+
+.button {
+  background:#00bc9c;
+  border: none;
+  color:#ffffff;
+  text-decoration: none;
+  text-align: center;
+}
+.button:hover{
+  border: 0 solid;
+}
+
+.service_area{
+  padding:  25px 0;
+}
+.child_text_area{
+  text-align: center;
+ padding: 0 50px;
+}
+.first_child_area{
+}
+.first_child_icon{
+  float: left;
+  font-size: 26px;
+  padding: 7px;
+  color: #00bc9c;
+}
+.first_child_text{
+  float: right;
+  width: 70%;
+}
+.second_child_icon{
+  float: left;
+  font-size: 27px;
+  padding: 7px;
+  color: #00bc9c;
+}
+.second_child_text{
+  float: right;
+  width: 70%;
+}
+.third_child_icon{
+  float: left;
+  font-size: 25px;
+  padding: 7px;
+  color: #00bc9c;
+}
+.third_child_text{
+  float: right;
+  width: 70%;
+}
+
+
+.lelest_works_area{
+  background: #f2f5f7;
+  width: 100%;
+  padding: 40px 0;
+}
+
+.head-text{
+  padding: 130px 0 55px 0;
+}
+
+.child-text{
+  padding: 25px 0 5px 0;
+}
+.child-text p{
+  font-size: 16px;
+}
+.inner-big-grid-child{
+  background: #ffffff;
+  max-width: 570px;
+  margin-left: 32px
+  
+}
+.big-first-grid-child{
+}
+
+.big-second-grid-child{
+}
+.owl-item{
+}
+
+.owl-dots{
+  text-align: center;
+  margin-top: 60px;
+}
+
+.owl-dots button{
+  display:inline-block;
+  border: 6px solid #506a85 !important;
+  border-radius: 50%;
+  margin: 0px 7px;
+
+}
+.owl-dots button.active{
+  border-color: #00bc9c !important;
+
+}
+.inner_work_area{
+  padding: 80px 100px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.footer-area{
+  background:#2f4052;
+  padding: 25px 0;
+  width: 100%;
+  color: #ffffff;
+}
+.footer_logo{
+  padding: 20px 0;
+}
+a{
+  color: #8c9aa8;
+  text-decoration: none;
+}
+
+.footer-area_search{
+  padding-top: 17px;
+}
+.footer-area_search form{
+  background: #4e5c6c;
+  padding: 0px;
+}
+.footer-area_search input{
+  border:0px solid ;
+  padding:6px 5px;
+  color: white;
+  background-color:  #4e5c6c;
+   
+}
+.footer-area_search button{
+  border:0px solid ;
+  border-radius: 5%;
+  color: white;
+  background-color:  #00bc9c;
+  margin-right: 5px; 
+  margin-bottom: 5px; 
+  padding: 2px 5px;
+}
+
+
+
+.footer-menu{
+  padding-top:12px ;
+  background: #283645;
+}
+.footer_menu_text{
+  color: #506a85;
+}
+.footer_menu_area {
+  text-align: right;
+}
+.footer_menu_area ul{
+
+}
+.footer_menu_area ul li{
+ display: inline-block;
+ padding-right: 7px;
+}
+
+.footer_menu_area ul li a{
+  text-decoration: none;
+  color: #506a85;
+  font-weight: bold;
+}
